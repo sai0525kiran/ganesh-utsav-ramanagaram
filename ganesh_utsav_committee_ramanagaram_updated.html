@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ganesh Utsav Committee | Ramanagaram</title>
+<meta name="description" content="Ganesh Utsav Committee Ramanagaram - Celebrating devotion, unity and tradition.">
+<style>
+:root{
+  --saffron:#f57c00; --deep:#7b1e00; --gold:#ffb300; --cream:#fff8ed;
+  --dark:#25120a; --white:#fff;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Arial,Helvetica,sans-serif;background:var(--cream);color:var(--dark);line-height:1.6}
+header{
+  position:fixed;top:0;width:100%;z-index:1000;background:rgba(123,30,0,.96);
+  box-shadow:0 3px 15px rgba(0,0,0,.2)
+}
+.nav{max-width:1150px;margin:auto;padding:14px 22px;display:flex;align-items:center;justify-content:space-between}
+.logo{color:white;font-weight:800;font-size:1.15rem;text-decoration:none}
+.logo span{color:#ffd54f}
+nav a{color:white;text-decoration:none;margin-left:24px;font-weight:600}
+nav a:hover{color:#ffd54f}
+.hero{
+  min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;
+  padding:110px 20px 70px;
+  background:
+  radial-gradient(circle at 50% 40%,rgba(255,193,7,.28),transparent 35%),
+  linear-gradient(135deg,#7b1e00,#e65100 55%,#ff9800);
+  color:white;position:relative;overflow:hidden
+}
+.hero:before,.hero:after{content:"";position:absolute;border-radius:50%;border:2px solid rgba(255,255,255,.15)}
+.hero:before{width:500px;height:500px}
+.hero:after{width:700px;height:700px}
+.hero-content{position:relative;z-index:1;max-width:850px}
+.om{font-size:4rem;color:#ffd54f;margin-bottom:5px}
+.hero h1{font-size:clamp(2.4rem,7vw,5rem);line-height:1.05;margin-bottom:15px}
+.hero h1 span{color:#ffd54f}
+.hero p{font-size:1.25rem;max-width:650px;margin:0 auto 28px}
+.btn{
+  display:inline-block;background:#ffd54f;color:#5d1700;padding:13px 25px;border-radius:30px;
+  text-decoration:none;font-weight:800;margin:6px;transition:.2s
+}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 18px rgba(0,0,0,.2)}
+.btn.alt{background:transparent;color:white;border:2px solid white}
+section{padding:80px 20px}
+.container{max-width:1100px;margin:auto}
+.title{text-align:center;color:var(--deep);font-size:2.2rem;margin-bottom:12px}
+.subtitle{text-align:center;max-width:700px;margin:0 auto 40px;color:#6b5146}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{
+  background:white;border-radius:18px;padding:28px;text-align:center;
+  box-shadow:0 8px 25px rgba(75,35,10,.09);border-top:4px solid var(--gold)
+}
+.icon{font-size:2.5rem;margin-bottom:10px}
+.card h3{color:var(--deep);margin-bottom:8px}
+.about{background:#fff}
+.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:35px;align-items:center}
+.about-box{background:linear-gradient(145deg,#fff3d6,#fff);padding:32px;border-radius:22px}
+.highlight{background:var(--deep);color:white;border-radius:22px;padding:35px}
+.highlight h3{color:#ffd54f;margin-bottom:12px}
+.events{background:#fff3d6}
+.event{display:flex;gap:20px;align-items:center;background:white;padding:20px;border-radius:15px;margin-bottom:15px}
+.date{min-width:75px;text-align:center;background:var(--deep);color:white;border-radius:12px;padding:10px}
+.date strong{display:block;font-size:1.5rem;color:#ffd54f}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.gallery div{
+  height:210px;border-radius:16px;display:flex;align-items:center;justify-content:center;
+  background:linear-gradient(135deg,#ffcc80,#e65100);color:white;font-size:2.5rem;
+  font-weight:bold;box-shadow:inset 0 0 0 1px rgba(255,255,255,.25)
+}
+.contact{text-align:center}
+.contact-box{background:var(--deep);color:white;border-radius:25px;padding:45px 25px}
+.contact-box h2{color:#ffd54f;margin-bottom:10px}
+footer{background:#3b1206;color:#f7d8bd;text-align:center;padding:25px 15px}
+@media(max-width:800px){
+  nav a{margin-left:10px;font-size:.85rem}
+  .cards,.about-grid,.gallery{grid-template-columns:1fr}
+  .gallery div{height:170px}
+}
+@media(max-width:520px){
+  .nav{padding:12px 14px}.logo{font-size:.95rem}
+  nav a{display:none}.hero{padding-top:90px}.om{font-size:3rem}
+  section{padding:60px 16px}.event{align-items:flex-start}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="nav">
+    <a class="logo" href="#home">🙏 Ganesh <span>Utsav Committee</span></a>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#events">Events</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="hero-content">
+    <div class="om">ॐ</div>
+    <h1>Ganesh Utsav <span>Committee</span></h1>
+    <p><strong>Ramanagaram, Visannapeta Mandal, NTR District, Andhra Pradesh — Celebrating Lord Ganesha with devotion, unity, culture and community spirit.</p>
+    <a class="btn" href="#events">View Celebrations</a>
+    <a class="btn alt" href="#contact">Join Us</a>
+  </div>
+</section>
+
+<section id="about" class="about">
+  <div class="container">
+    <h2 class="title">About Our Committee</h2>
+    <p class="subtitle">A community-driven celebration bringing families, youth and devotees together in Ramanagaram.</p>
+    <div class="about-grid">
+      <div class="about-box">
+        <h3>🙏 Our Mission</h3>
+        <p>Ganesh Utsav Committee Ramanagaram works to organize a joyful and meaningful Ganesh festival while promoting unity, cultural traditions, service and community participation.</p>
+        <br>
+        <p>Everyone is welcome to take part in the celebrations, cultural programs and community activities.</p>
+      </div>
+      <div class="highlight">
+        <h3>Ganpati Bappa Morya!</h3>
+        <p>May Lord Ganesha bless every family with happiness, prosperity, wisdom and success.</p>
+        <br>
+        <p><strong>Location:</strong> Ramanagaram, Visannapeta Mandal, NTR District, AP</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="events" class="events">
+  <div class="container">
+    <h2 class="title">Utsav Programs</h2>
+    <p class="subtitle">Complete 11-day Ganesh Utsav celebration schedule — September 14 to September 24.</p>
+
+    <div class="event"><div class="date"><strong>14</strong>SEP</div><div><h3>Day 1 — Ganesh Idol Installation</h3><p>Ganesh Idol Sthapana &amp; Special Pooja.</p></div></div>
+    <div class="event"><div class="date"><strong>15</strong>SEP</div><div><h3>Day 2 — Aarti &amp; Bhajans</h3><p>Morning &amp; Evening Aarti with devotional Bhajans.</p></div></div>
+    <div class="event"><div class="date"><strong>16</strong>SEP</div><div><h3>Day 3 — Special Pooja</h3><p>Special Pooja followed by Prasadam Distribution.</p></div></div>
+    <div class="event"><div class="date"><strong>17</strong>SEP</div><div><h3>Day 4 — Bhajan Program</h3><p>Bhajans &amp; Devotional Music Program.</p></div></div>
+    <div class="event"><div class="date"><strong>18</strong>SEP</div><div><h3>Day 5 — Children's Cultural Programs</h3><p>Cultural performances and activities for children.</p></div></div>
+    <div class="event"><div class="date"><strong>19</strong>SEP</div><div><h3>Day 6 — Devotional Songs</h3><p>Devotional Songs &amp; Community Program.</p></div></div>
+    <div class="event"><div class="date"><strong>20</strong>SEP</div><div><h3>Day 7 — Special Pooja &amp; Annadanam</h3><p>Special Ganesh Pooja followed by Annadanam.</p></div></div>
+    <div class="event"><div class="date"><strong>21</strong>SEP</div><div><h3>Day 8 — Cultural &amp; Traditional Dance</h3><p>Cultural and traditional dance programs.</p></div></div>
+    <div class="event"><div class="date"><strong>22</strong>SEP</div><div><h3>Day 9 — Community Celebration</h3><p>Community Celebration, Games &amp; Entertainment.</p></div></div>
+    <div class="event"><div class="date"><strong>23</strong>SEP</div><div><h3>Day 10 — Grand Aarti</h3><p>Grand Aarti &amp; Special Pooja.</p></div></div>
+    <div class="event"><div class="date"><strong>24</strong>SEP</div><div><h3>Day 11 — Grand Ganesh Visarjan</h3><p>Grand Ganesh Visarjan Procession &amp; Immersion Ceremony.</p></div></div>
+    <div class="about-box" style="margin-top:28px;"><h3>🪔 Daily Schedule</h3><p><strong>Morning:</strong> 7:00 AM – Ganesh Pooja | 8:00 AM – Aarti | 8:30 AM – Prasadam</p><p><strong>Evening:</strong> 6:30 PM – Special Pooja | 7:00 PM – Aarti | 7:30 PM – Cultural/Devotional Program | 9:00 PM – Prasadam</p></div>
+  </div>
+</section>
+
+<section id="gallery">
+  <div class="container">
+    <h2 class="title">Our Celebrations</h2>
+    <p class="subtitle">Replace these placeholders with your committee's real festival photographs.</p>
+    <div class="gallery">
+      <div>🕉️</div><div>🐘</div><div>🙏</div>
+      <div>🎉</div><div>🌺</div><div>🥁</div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="container">
+    <div class="contact-box">
+      <h2>Be Part of the Celebration</h2>
+      <p>For donations, volunteering, event participation or committee information, contact the Ganesh Utsav Committee, Ramanagaram.</p>
+      <br>
+      <a class="btn" href="tel:+919550314889">📞 Contact Committee</a>
+      <a class="btn" href="https://wa.me/919550314889" target="_blank">💬 WhatsApp Us</a>
+      <a class="btn alt" href="mailto:kiran630974@gmail.com">✉️ Email Us</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <p>© 2026 Ganesh Utsav Committee, Ramanagaram. All Rights Reserved.</p>
+  <p>🙏 Ganpati Bappa Morya! 🙏</p>
+</footer>
+
+</body>
+</html>
