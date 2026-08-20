@@ -1,0 +1,10 @@
+ganesh-utsav-committee/
+│
+├── index.html
+├── style.css
+├── script.js
+├── README.md
+│
+└── images/
+    ├── ganesh-logo.png
+    └── ganesh-idol.jpg
